@@ -105,7 +105,7 @@ export function Navbar() {
             type="button"
             onClick={toggleLang}
             aria-label={t.nav.switchLanguageLabel}
-            className="cf-transition inline-flex h-10 whitespace-nowrap items-center gap-1 rounded-xl border border-cf-border bg-cf-surface px-2.5 text-xs font-semibold text-cf-on-surface hover:bg-cf-surface-low cursor-pointer"
+            className="cf-transition inline-flex h-11 whitespace-nowrap items-center gap-1 rounded-xl border border-cf-border bg-cf-surface px-3 text-xs font-semibold text-cf-on-surface hover:bg-cf-surface-low focus-visible:outline-2 focus-visible:outline-cf-primary cursor-pointer"
           >
             <Globe className="h-4 w-4 text-cf-on-surface-variant" aria-hidden="true" />
             <span className={lang === "ar" ? "font-tabular" : ""}>
@@ -118,7 +118,7 @@ export function Navbar() {
             onClick={() => setMobileOpen((v) => !v)}
             aria-expanded={mobileOpen}
             aria-label={mobileOpen ? t.nav.closeMenuLabel : t.nav.openMenuLabel}
-            className="cf-transition inline-flex h-10 w-10 items-center justify-center rounded-xl border border-cf-border bg-cf-surface text-cf-on-surface hover:bg-cf-surface-low cursor-pointer"
+            className="cf-transition inline-flex h-11 w-11 items-center justify-center rounded-xl border border-cf-border bg-cf-surface text-cf-on-surface hover:bg-cf-surface-low focus-visible:outline-2 focus-visible:outline-cf-primary cursor-pointer"
           >
             {mobileOpen ? (
               <X className="h-5 w-5" aria-hidden="true" />

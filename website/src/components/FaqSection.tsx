@@ -38,7 +38,7 @@ export function FaqSection() {
                     aria-expanded={isOpen}
                     aria-controls={panelId}
                     onClick={() => setOpenIndex(isOpen ? null : idx)}
-                    className="cf-transition flex w-full items-center justify-between gap-3 sm:gap-4 px-4 py-3.5 text-start text-sm font-bold text-cf-on-surface hover:bg-cf-surface-low sm:px-6 sm:py-5 sm:text-base cursor-pointer focus-visible:outline-2 focus-visible:outline-inset focus-visible:outline-cf-primary"
+                    className="cf-transition flex w-full items-center justify-between gap-3 sm:gap-4 px-4 py-3.5 text-start text-sm font-bold text-cf-on-surface hover:bg-cf-surface-low sm:px-6 sm:py-5 sm:text-base cursor-pointer focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-cf-primary"
                   >
                     <span>{item.question}</span>
                     <ChevronDown

@@ -59,10 +59,10 @@ export function DownloadSection() {
   return (
     <section
       id="download"
-      className="border-y border-cf-hero-border bg-cf-hero-bg py-10 text-white sm:py-24"
+      className="cf-hero-gradient border-y border-cf-hero-border py-10 text-white sm:py-24"
     >
       <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-        <div className="rounded-2xl border border-cf-hero-border bg-cf-hero-accent p-4 sm:p-10">
+        <div className="rounded-2xl border border-cf-hero-border bg-slate-900/90 p-4 sm:p-10 shadow-2xl shadow-slate-950/30">
           <div className="max-w-2xl">
             <h2 className="text-xl font-bold tracking-tight text-white sm:text-3xl">
               {t.download.title}
@@ -73,7 +73,7 @@ export function DownloadSection() {
           </div>
 
           {!isApkAvailable && (
-            <div className="mt-5 sm:mt-6 rounded-xl border border-[#FBBF24]/30 bg-[#0B2144]/70 p-3.5 sm:p-4">
+            <div className="mt-5 sm:mt-6 rounded-xl border border-[#FBBF24]/30 bg-cf-hero-bg/70 p-3.5 sm:p-4">
               <div className="flex items-start gap-3">
                 <Info className="mt-0.5 h-5 w-5 shrink-0 text-[#FBBF24]" aria-hidden="true" />
                 <div>
@@ -93,7 +93,7 @@ export function DownloadSection() {
               <a
                 href={apk.downloadUrl}
                 download={`CashFlow-v${apk.version}.apk`}
-                className="cf-transition inline-flex min-h-[50px] sm:min-h-[52px] w-full items-center justify-center gap-2.5 rounded-xl bg-[#2563EB] px-6 sm:px-8 py-3 sm:py-3.5 text-sm sm:text-base font-bold text-white hover:bg-[#1D4ED8] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white sm:w-auto"
+                className="cf-transition inline-flex min-h-[50px] sm:min-h-[52px] w-full items-center justify-center gap-2.5 rounded-xl bg-cf-primary px-6 sm:px-8 py-3 sm:py-3.5 text-sm sm:text-base font-bold text-white hover:bg-cf-primary-pressed focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white sm:w-auto"
               >
                 <Download className="h-5 w-5" aria-hidden="true" />
                 <span>{t.download.downloadButton}</span>
@@ -103,7 +103,7 @@ export function DownloadSection() {
                 type="button"
                 disabled
                 aria-disabled="true"
-                className="inline-flex min-h-[50px] sm:min-h-[52px] w-full cursor-not-allowed items-center justify-center gap-2.5 rounded-xl border border-cf-hero-border bg-[#0B2144] px-6 sm:px-8 py-3 sm:py-3.5 text-sm sm:text-base font-semibold text-[#94A3B8] sm:w-auto"
+                className="inline-flex min-h-[50px] sm:min-h-[52px] w-full cursor-not-allowed items-center justify-center gap-2.5 rounded-xl border border-cf-hero-border bg-cf-hero-bg px-6 sm:px-8 py-3 sm:py-3.5 text-sm sm:text-base font-semibold text-[#94A3B8] sm:w-auto"
               >
                 <Clock className="h-5 w-5 text-[#FBBF24]" aria-hidden="true" />
                 <span>{t.download.comingSoonButton}</span>
@@ -115,7 +115,7 @@ export function DownloadSection() {
             {metadataItems.map((item) => (
               <div
                 key={item.label}
-                className="last:col-span-2 sm:last:col-span-1 rounded-xl border border-cf-hero-border bg-[#0B2144]/75 px-3 py-2.5 sm:px-4 sm:py-3"
+                className="last:col-span-2 sm:last:col-span-1 rounded-xl border border-cf-hero-border bg-cf-hero-bg/75 px-3 py-2.5 sm:px-4 sm:py-3"
               >
                 <dt className="text-[11px] font-medium text-[#94A3B8]">
                   {item.label}
@@ -133,7 +133,7 @@ export function DownloadSection() {
           </dl>
 
           {releaseNotes && (
-            <div className="mt-4 sm:mt-6 rounded-xl border border-cf-hero-border bg-[#0B2144]/70 p-3.5 sm:p-5">
+            <div className="mt-4 sm:mt-6 rounded-xl border border-cf-hero-border bg-cf-hero-bg/70 p-3.5 sm:p-5">
               <div className="flex items-center gap-2 text-sm font-bold text-white">
                 <ShieldCheck className="h-4 w-4 text-[#34D399]" aria-hidden="true" />
                 <h3>{t.download.releaseNotesHeading}</h3>
@@ -149,7 +149,7 @@ export function DownloadSection() {
             type="button"
             onClick={() => setGuidesOpen((v) => !v)}
             aria-expanded={guidesOpen}
-            className="mt-4 flex w-full items-center justify-between gap-2 rounded-xl border border-cf-hero-border bg-[#0B2144]/60 px-4 py-3 text-xs font-semibold text-[#CBD5E1] hover:bg-[#0B2144]/80 md:hidden cursor-pointer"
+            className="mt-4 flex w-full items-center justify-between gap-2 rounded-xl border border-cf-hero-border bg-cf-hero-bg/60 px-4 py-3 text-xs font-semibold text-[#CBD5E1] hover:bg-cf-hero-bg/80 md:hidden cursor-pointer"
           >
             <span>
               {lang === "ar"
@@ -169,7 +169,7 @@ export function DownloadSection() {
               guidesOpen ? "grid" : "hidden"
             }`}
           >
-            <div className="rounded-xl border border-cf-hero-border bg-[#0B2144]/60 p-3.5 sm:p-5">
+            <div className="rounded-xl border border-cf-hero-border bg-cf-hero-bg/60 p-3.5 sm:p-5">
               <div className="flex items-center gap-2 text-sm font-bold text-white">
                 <CheckCircle2 className="h-4 w-4 shrink-0 text-[#60A5FA]" aria-hidden="true" />
                 <h3>{t.download.updateGuideHeading}</h3>
@@ -177,7 +177,7 @@ export function DownloadSection() {
               <ol className="mt-3 space-y-2 text-xs leading-relaxed text-[#CBD5E1]">
                 {t.download.updateGuideSteps.map((step, index) => (
                   <li key={index} className="flex items-start gap-2">
-                    <span className="font-tabular mt-0.5 inline-flex h-4 w-4 shrink-0 items-center justify-center rounded-full bg-[#2563EB]/25 text-[10px] font-bold text-[#93C5FD]">
+                    <span className="font-tabular mt-0.5 inline-flex h-4 w-4 shrink-0 items-center justify-center rounded-full bg-cf-primary/25 text-[10px] font-bold text-[#93C5FD]">
                       {index + 1}
                     </span>
                     <span>{step}</span>
@@ -186,7 +186,7 @@ export function DownloadSection() {
               </ol>
             </div>
 
-            <div className="rounded-xl border border-cf-hero-border bg-[#0B2144]/60 p-3.5 sm:p-5">
+            <div className="rounded-xl border border-cf-hero-border bg-cf-hero-bg/60 p-3.5 sm:p-5">
               <div className="flex items-center gap-2 text-sm font-bold text-white">
                 <Wrench className="h-4 w-4 shrink-0 text-[#FBBF24]" aria-hidden="true" />
                 <h3>{t.download.troubleshootingHeading}</h3>

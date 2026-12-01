@@ -1,17 +1,41 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useRef, useState } from "react";
 import { useLanguage } from "@/components/LanguageProvider";
 import { PhoneFrame } from "@/components/PhoneFrame";
 
 export function AppPreviewSection() {
-  const { t } = useLanguage();
+  const { dir, t } = useLanguage();
   const [selectedId, setSelectedId] = useState<string>(
     t.preview.screens[0]?.id ?? "dashboard"
   );
+  const tabRefs = useRef<Array<HTMLButtonElement | null>>([]);
 
+  const screens = t.preview.screens;
   const activeScreen =
-    t.preview.screens.find((s) => s.id === selectedId) ?? t.preview.screens[0];
+    screens.find((s) => s.id === selectedId) ?? screens[0];
+
+  const handleTabKeyDown = (e: React.KeyboardEvent<HTMLButtonElement>, idx: number) => {
+    const lastIdx = screens.length - 1;
+    let nextIdx: number | null = null;
+    const isRtl = dir === "rtl";
+
+    if (e.key === "ArrowRight") {
+      nextIdx = isRtl ? (idx === 0 ? lastIdx : idx - 1) : (idx === lastIdx ? 0 : idx + 1);
+    } else if (e.key === "ArrowLeft") {
+      nextIdx = isRtl ? (idx === lastIdx ? 0 : idx + 1) : (idx === 0 ? lastIdx : idx - 1);
+    } else if (e.key === "Home") {
+      nextIdx = 0;
+    } else if (e.key === "End") {
+      nextIdx = lastIdx;
+    }
+
+    if (nextIdx !== null && screens[nextIdx]) {
+      e.preventDefault();
+      setSelectedId(screens[nextIdx].id);
+      tabRefs.current[nextIdx]?.focus();
+    }
+  };
 
   return (
     <section id="preview" className="py-10 sm:py-24">
@@ -35,18 +59,25 @@ export function AppPreviewSection() {
             aria-label={t.preview.title}
             className="no-scrollbar -mx-4 flex flex-nowrap gap-2 overflow-x-auto px-4 pb-1 sm:mx-0 sm:flex-wrap sm:overflow-visible sm:px-0 sm:pb-0"
           >
-            {t.preview.screens.map((screen) => {
+            {screens.map((screen, idx) => {
               const active = screen.id === activeScreen.id;
               return (
                 <button
                   key={screen.id}
+                  ref={(el) => {
+                    tabRefs.current[idx] = el;
+                  }}
+                  id={`preview-tab-${screen.id}`}
                   role="tab"
                   type="button"
                   aria-selected={active}
+                  aria-controls="preview-tabpanel"
+                  tabIndex={active ? 0 : -1}
                   onClick={() => setSelectedId(screen.id)}
-                  className={`cf-transition shrink-0 whitespace-nowrap rounded-xl px-3.5 py-2 text-xs font-semibold cursor-pointer focus-visible:outline-2 focus-visible:outline-cf-primary ${
+                  onKeyDown={(e) => handleTabKeyDown(e, idx)}
+                  className={`cf-transition shrink-0 whitespace-nowrap rounded-full px-4 py-2 text-xs font-semibold cursor-pointer focus-visible:outline-2 focus-visible:outline-cf-primary ${
                     active
-                      ? "bg-cf-primary text-white"
+                      ? "bg-cf-primary text-white shadow-sm"
                       : "border border-cf-border bg-cf-surface text-cf-on-surface-variant hover:bg-cf-surface-low hover:text-cf-on-surface"
                   }`}
                 >
@@ -58,7 +89,12 @@ export function AppPreviewSection() {
         </div>
 
         {/* Featured Screen + Strip */}
-        <div className="mt-6 sm:mt-10 cf-card p-4 sm:p-8 lg:p-10">
+        <div
+          role="tabpanel"
+          id="preview-tabpanel"
+          aria-labelledby={`preview-tab-${activeScreen.id}`}
+          className="mt-6 sm:mt-10 cf-card p-4 sm:p-8 lg:p-10"
+        >
           <div className="grid items-center gap-5 sm:gap-8 lg:grid-cols-12">
             <div className="lg:col-span-5">
               <PhoneFrame src={activeScreen.src} alt={activeScreen.title} />
@@ -78,8 +114,8 @@ export function AppPreviewSection() {
               </div>
 
               {/* Thumbnail Selector Strip (desktop/tablet; mobile uses top pill bar) */}
-              <div className="hidden sm:grid sm:grid-cols-5 gap-3">
-                {t.preview.screens.map((screen) => {
+              <div className="hidden sm:grid sm:grid-cols-3 lg:grid-cols-6 gap-3">
+                {screens.map((screen) => {
                   const active = screen.id === activeScreen.id;
                   return (
                     <button

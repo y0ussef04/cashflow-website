@@ -90,9 +90,21 @@ export default function PrivacyPolicyPage() {
               {isAr ? "5. جهة الاتصال وطلبات الخصوصية" : "5. Contact & Privacy Requests"}
             </h2>
             <p>
-              {isAr
-                ? `الجهة المسؤولة: ${siteConfig.legalEntity ?? "سيتم نشر بيانات الجهة المسؤولة عند الإطلاق"}. لطلبات الخصوصية أو حذف بيانات الاشتراك، تواصل عبر الهاتف ${siteConfig.contact.supportPhoneDisplay} أو البريد الإلكتروني: ${siteConfig.contact.supportEmail ?? "سيتم نشر بريد الدعم عند الإطلاق"}.`
-                : `Operator: ${siteConfig.legalEntity ?? "Operator details will be published at launch"}. For privacy or subscription-data deletion inquiries, contact ${siteConfig.contact.supportPhoneDisplay} or email: ${siteConfig.contact.supportEmail ?? "Support email available at launch"}.`}
+              {isAr ? (
+                <>
+                  الجهة المسؤولة: {siteConfig.legalEntity ?? "سيتم نشر بيانات الجهة المسؤولة عند الإطلاق"}. لطلبات الخصوصية أو حذف بيانات الاشتراك، تواصل عبر الهاتف{" "}
+                  <bdi dir="ltr" className="font-tabular font-semibold text-cf-on-surface">
+                    {siteConfig.contact.supportPhoneDisplay}
+                  </bdi>{" "}
+                  أو البريد الإلكتروني:{" "}
+                  <bdi dir="ltr" className="font-tabular">
+                    {siteConfig.contact.supportEmail ?? "سيتم نشر بريد الدعم عند الإطلاق"}
+                  </bdi>
+                  .
+                </>
+              ) : (
+                `Operator: ${siteConfig.legalEntity ?? "Operator details will be published at launch"}. For privacy or subscription-data deletion inquiries, contact ${siteConfig.contact.supportPhoneDisplay} or email: ${siteConfig.contact.supportEmail ?? "Support email available at launch"}.`
+              )}
             </p>
           </section>
         </div>

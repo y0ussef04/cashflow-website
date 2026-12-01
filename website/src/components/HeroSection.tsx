@@ -20,7 +20,7 @@ export function HeroSection() {
   return (
     <section
       id="top"
-      className="relative border-b border-cf-border bg-cf-surface"
+      className="cf-ambient-bg relative border-b border-cf-border bg-cf-surface"
     >
       <div className="mx-auto max-w-6xl px-4 py-8 sm:px-6 sm:py-20 lg:px-8 lg:py-24">
         <div className="grid items-center gap-7 lg:grid-cols-12 lg:gap-10">
@@ -108,9 +108,9 @@ export function HeroSection() {
             </div>
           </div>
 
-          {/* Authentic App Preview Column (Deep Midnight Sapphire Showcase Panel) */}
+          {/* Authentic App Preview Column (Deep Cobalt-Slate Showcase Panel) */}
           <div className="lg:col-span-5">
-            <div className="rounded-2xl sm:rounded-3xl border border-cf-hero-border bg-cf-hero-bg p-4 sm:p-8">
+            <div className="cf-hero-gradient rounded-2xl sm:rounded-3xl border border-cf-hero-border p-4 sm:p-8 ring-1 ring-white/10 shadow-xl shadow-blue-950/15">
               <PhoneFrame
                 src="/screenshots/dashboard.png"
                 alt={t.hero.screenCaption}

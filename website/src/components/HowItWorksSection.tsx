@@ -41,7 +41,7 @@ export function HowItWorksSection() {
                   key={step.number}
                   type="button"
                   onClick={() => setActiveIndex(idx)}
-                  aria-expanded={isSelected}
+                  aria-pressed={isSelected}
                   className={`cf-transition w-full rounded-2xl border p-3.5 lg:p-5 text-start cursor-pointer focus-visible:outline-2 focus-visible:outline-cf-primary ${
                     isSelected
                       ? "border-cf-primary bg-cf-primary-container/60"
@@ -78,7 +78,7 @@ export function HowItWorksSection() {
 
           {/* Synchronized Authentic App Screenshot */}
           <div className="lg:col-span-5">
-            <div className="rounded-2xl sm:rounded-3xl border border-cf-border bg-cf-bg p-4 sm:p-8">
+            <div className="rounded-2xl sm:rounded-3xl border border-cf-border bg-cf-bg/90 p-4 sm:p-8 shadow-sm">
               <PhoneFrame
                 src={matchedScreen.src}
                 alt={matchedScreen.title}

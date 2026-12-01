@@ -1,50 +1,50 @@
 @import "tailwindcss";
 
 :root {
-  /* CashFlow Android Light Color Scheme (Color.kt & ExtendedColors.kt) */
-  --cf-primary: #175cd3;
-  --cf-primary-pressed: #1249a8;
-  --cf-primary-container: #f0f5ff;
-  --cf-on-primary-container: #0b2144;
+  /* Direction A: Neo-Bank Fluid + Glassmorphism Palette — Electric Cobalt & Frosted Slate */
+  --cf-primary: #2563eb;
+  --cf-primary-pressed: #1d4ed8;
+  --cf-primary-container: #dbeafe;
+  --cf-on-primary-container: #1e3a8a;
 
-  /* Deep Midnight Sapphire Hero / Launch Canvas */
-  --cf-hero-bg: #0b2144;
-  --cf-hero-accent: #133266;
-  --cf-hero-border: #1e3a6d;
+  /* Deep Cobalt-Slate Hero / Launch Canvas */
+  --cf-hero-bg: #0f172a;
+  --cf-hero-accent: #1e3a8a;
+  --cf-hero-border: #334155;
 
   /* Brand Logo Tokens ("Flow Nexus") */
-  --cf-logo-royal: #1e6bff;
-  --cf-logo-fold: #0d47b8;
-  --cf-logo-sky: #38bdf8;
+  --cf-logo-royal: #2563eb;
+  --cf-logo-fold: #1e3a8a;
+  --cf-logo-sky: #0ea5e9;
 
-  /* Neutral Light Surfaces (Cool Alabaster) */
-  --cf-bg: #f4f6f9;
+  /* Neutral Light Surfaces (Soft Neo-Bank Ice-Slate) */
+  --cf-bg: #f0f4fa;
   --cf-surface: #ffffff;
-  --cf-surface-low: #f8fafc;
-  --cf-surface-container: #eaeff5;
-  --cf-surface-high: #e2e8f0;
+  --cf-surface-low: #e8eef7;
+  --cf-surface-container: #e8eef7;
+  --cf-surface-high: #dce5f2;
   --cf-on-surface: #0f172a;
-  --cf-on-surface-variant: #475467;
-  --cf-text-muted: #667085;
-  --cf-outline-variant: #e2e8f0;
-  --cf-separator: #eef2f6;
+  --cf-on-surface-variant: #475569;
+  --cf-text-muted: #475569;
+  --cf-outline-variant: #cbd5e1;
+  --cf-separator: #e2e8f0;
 
   /* Semantic Colors */
-  --cf-profit-ink: #067647;
-  --cf-profit-bg: #ecfdf3;
-  --cf-profit-on: #054f31;
+  --cf-profit-ink: #047857;
+  --cf-profit-bg: #ecfdf5;
+  --cf-profit-on: #064e3b;
 
-  --cf-loss-ink: #b42318;
-  --cf-loss-bg: #fef3f2;
+  --cf-loss-ink: #b91c1c;
+  --cf-loss-bg: #fef2f2;
   --cf-loss-on: #7f1d1d;
 
-  --cf-warning-ink: #b54708;
-  --cf-warning-bg: #fffaeb;
-  --cf-warning-on: #7a2e0e;
+  --cf-warning-ink: #b45309;
+  --cf-warning-bg: #fffbeb;
+  --cf-warning-on: #92400e;
 
-  --cf-info-ink: #175cd3;
-  --cf-info-bg: #f0f5ff;
-  --cf-info-on: #0b2144;
+  --cf-info-ink: #1d4ed8;
+  --cf-info-bg: #eff6ff;
+  --cf-info-on: #1e3a8a;
 }
 
 @theme inline {
@@ -98,16 +98,29 @@ html[lang="en"] body {
 }
 
 .font-tabular {
-  font-family: var(--font-inter-local), "Inter", system-ui, sans-serif;
+  font-family: var(--font-mono-local), "JetBrains Mono", ui-monospace, monospace;
   font-feature-settings: "tnum" 1;
   font-variant-numeric: tabular-nums;
 }
 
-/* CashFlow Outlined Card pattern (1px outlineVariant on crisp surface, no nested shadows) */
+/* Frosted Neo-Bank glass card matching CashFlow Android Direction A */
 .cf-card {
-  background-color: var(--cf-surface);
-  border: 1px solid var(--cf-outline-variant);
-  border-radius: 16px;
+  background-color: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(203, 213, 225, 0.75);
+  border-radius: 18px;
+  box-shadow: 0 8px 28px -8px rgba(15, 23, 42, 0.08), 0 1px 3px rgba(15, 23, 42, 0.04);
+}
+
+.cf-hero-gradient {
+  background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 52%, #2563eb 100%);
+}
+
+.cf-ambient-bg {
+  background-image:
+    radial-gradient(circle at 12% 18%, rgba(37, 99, 235, 0.08), transparent 42%),
+    radial-gradient(circle at 88% 80%, rgba(14, 165, 233, 0.08), transparent 45%);
 }
 
 .cf-tonal-panel {

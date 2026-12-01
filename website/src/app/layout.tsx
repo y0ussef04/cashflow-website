@@ -6,10 +6,10 @@ import { siteConfig } from "@/lib/config";
 import { translations } from "@/lib/i18n";
 import { PublicCatalogProvider } from "@/components/PublicCatalogProvider";
 
-const cairo = localFont({
-  src: "../fonts/cairo.ttf",
+const readexPro = localFont({
+  src: "../fonts/readex_pro.ttf",
   variable: "--font-cairo-local",
-  weight: "400 800",
+  weight: "400 700",
   display: "swap",
 });
 
@@ -20,8 +20,15 @@ const inter = localFont({
   display: "swap",
 });
 
+const jetbrainsMono = localFont({
+  src: "../fonts/jetbrains_mono.ttf",
+  variable: "--font-mono-local",
+  weight: "400 800",
+  display: "swap",
+});
+
 export const viewport: Viewport = {
-  themeColor: "#0B2144",
+  themeColor: "#0F172A",
   width: "device-width",
   initialScale: 1,
 };
@@ -98,7 +105,7 @@ export default function RootLayout({
       lang="ar"
       dir="rtl"
       suppressHydrationWarning
-      className={`${cairo.variable} ${inter.variable}`}
+      className={`${readexPro.variable} ${inter.variable} ${jetbrainsMono.variable}`}
     >
       <head>
         <script dangerouslySetInnerHTML={{ __html: initLangScript }} />

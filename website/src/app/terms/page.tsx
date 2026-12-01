@@ -79,9 +79,17 @@ export default function TermsOfServicePage() {
               {isAr ? "4. الاسترداد وإخلاء المسؤولية الأمنية" : "4. Refunds & Security Notice"}
             </h2>
             <p>
-              {isAr
-                ? `لن يطلب فريق دعم CashFlow أبداً كلمات المرور أو رموز التحقق TOTP أو مفاتيح التوقيع الخاصة. تخضع طلبات الاسترداد للمراجعة اليدوية وفق سجل الدفع الموثق. الجهة المسؤولة: ${siteConfig.legalEntity ?? "سيتم نشر بيانات الجهة المسؤولة عند الإطلاق"}.`
-                : `CashFlow support will NEVER ask for passwords, TOTP MFA codes, or private signing keys. Refund requests are reviewed manually against verified payment records. Operator: ${siteConfig.legalEntity ?? "Operator details will be published at launch"}.`}
+              {isAr ? (
+                <>
+                  لن يطلب فريق دعم CashFlow أبداً كلمات المرور أو رموز التحقق TOTP أو مفاتيح التوقيع الخاصة. تخضع طلبات الاسترداد للمراجعة اليدوية وفق سجل الدفع الموثق. الجهة المسؤولة:{" "}
+                  <bdi dir="ltr" className="font-tabular font-semibold text-cf-on-surface">
+                    {siteConfig.legalEntity ?? "سيتم نشر بيانات الجهة المسؤولة عند الإطلاق"}
+                  </bdi>
+                  .
+                </>
+              ) : (
+                `CashFlow support will NEVER ask for passwords, TOTP MFA codes, or private signing keys. Refund requests are reviewed manually against verified payment records. Operator: ${siteConfig.legalEntity ?? "Operator details will be published at launch"}.`
+              )}
             </p>
           </section>
         </div>
