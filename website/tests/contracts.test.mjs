@@ -109,8 +109,10 @@ test('download section hides technical fingerprints from public UI while preserv
   const verified = validateReleaseManifest(manifest);
   assert.equal(verified.status, 'PUBLISHED');
   assert.equal(verified.application_id, 'com.cashflow.app');
-  assert.equal(verified.version_code, 4);
-  assert.equal(verified.version_name, '1.3.0');
+  assert.equal(verified.version_code, manifest.version_code);
+  assert.ok(Number.isInteger(verified.version_code) && verified.version_code >= 1);
+  assert.equal(verified.version_name, manifest.version_name);
+  assert.match(verified.version_name, /^\d+\.\d+\.\d+$/);
   assert.match(verified.apk_sha256, /^[a-fA-F0-9]{64}$/);
   assert.match(verified.signer_cert_sha256, /^[a-fA-F0-9]{64}$/);
 
