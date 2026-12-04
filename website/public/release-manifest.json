@@ -1,18 +1,18 @@
 {
     "status":  "PUBLISHED",
     "application_id":  "com.cashflow.app",
-    "version_code":  7,
-    "version_name":  "1.4.2",
+    "version_code":  8,
+    "version_name":  "1.5.0",
     "min_supported_version_code":  1,
     "min_supported_version_name":  "1.0.0",
     "min_sdk":  26,
     "target_sdk":  35,
-    "download_url":  "https://cashflow-website-1ur.pages.dev/downloads/CashFlow-v1.4.2.apk",
-    "apk_sha256":  "a0e1a13248322f9d57fef28c4d07941eb48a3837ca86374ff154a070f6a1b2c7",
+    "download_url":  "https://cashflow-website-1ur.pages.dev/downloads/CashFlow-v1.5.0.apk",
+    "apk_sha256":  "705c08d3f1297bd5832f8d2f6a6bb95a5fb8f485aef16a6bbf3b17e843776337",
     "signer_cert_sha256":  "2689db5025f902bf7399d5cf0b209dea67470fe581e24c5b6e15e2ac1153b90f",
-    "size_bytes":  3940879,
-    "released_at":  "2026-12-03T18:06:17Z",
+    "size_bytes":  3969879,
+    "released_at":  "2026-12-04T12:22:53Z",
     "mandatory_update":  false,
-    "release_notes_ar":  "إضافة خيار تسجيل رسائل المحافظ الصادرة كمصروف، وإصلاح ظهور الشاشة الرئيسية عند أول فتح، وتحسين مدة شاشة البداية وتوافق عرض رقم الإصدار وخطط الاشتراك.",
-    "release_notes_en":  "Added expense classification for outgoing wallet SMS, fixed first-launch home screen rendering, extended splash screen duration, and fixed version badge and subscription plan fallback display."
+    "release_notes_ar":  "تأكيد تلقائي ذكي لرسائل المحافظ الواضحة على السيناريو الطبيعي، مع إمكانية تعديل السيناريو والعمولة بعد التأكيد قبل تقفيل اليومية وفلتر سريع للعمليات التلقائية.",
+    "release_notes_en":  "Smart auto-confirmation for clear wallet SMS on default scenarios, post-confirmation atomic transaction editing before daily closing, and a quick filter for auto-confirmed transactions."
 }
