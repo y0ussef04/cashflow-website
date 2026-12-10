@@ -1,18 +1,18 @@
 {
     "status":  "PUBLISHED",
     "application_id":  "com.cashflow.app",
-    "version_code":  10,
-    "version_name":  "1.7.0",
+    "version_code":  11,
+    "version_name":  "1.7.1",
     "min_supported_version_code":  1,
     "min_supported_version_name":  "1.0.0",
     "min_sdk":  26,
     "target_sdk":  35,
-    "download_url":  "https://cashflow-website-1ur.pages.dev/downloads/CashFlow-v1.7.0.apk",
-    "apk_sha256":  "50d1502b1b2d759cb35907ccd17a4bb5f0aa9777a8ec893caa0bf39f3c97b5df",
+    "download_url":  "https://cashflow-website-1ur.pages.dev/downloads/CashFlow-v1.7.1.apk",
+    "apk_sha256":  "6e2813ef16b961ed8ca93f03ffa76a06b88cdd2e35ed74eda6229404a800d402",
     "signer_cert_sha256":  "2689db5025f902bf7399d5cf0b209dea67470fe581e24c5b6e15e2ac1153b90f",
-    "size_bytes":  4447983,
-    "released_at":  "2026-12-10T17:50:05Z",
+    "size_bytes":  4453159,
+    "released_at":  "2026-12-10T21:29:30Z",
     "mandatory_update":  false,
-    "release_notes_ar":  "إضافة نظام تتبع حدود المحافظ الإلكترونية المنفصل (الاستلام والإرسال يومياً وشهرياً) مع تحذيرات 70% و85% و95% و100% وتنبيه حبس الرصيد.",
-    "release_notes_en":  "Added separate daily and monthly incoming/outgoing wallet limit tracking with 70/85/95/100% alerts and trapped-funds warning."
+    "release_notes_ar":  "إضافة ميزة تسوية وتعديل رصيد المحافظ الإلكترونية مباشرةً للرصيد الفعلي الحالي بدون التأثير على الأرباح أو حدود الاستخدام اليومية والشهرية.",
+    "release_notes_en":  "Added direct wallet balance adjustment to match actual current balance without affecting profits or daily/monthly usage limits."
 }
