@@ -1,18 +1,18 @@
 {
     "status":  "PUBLISHED",
     "application_id":  "com.cashflow.app",
-    "version_code":  9,
-    "version_name":  "1.6.0",
+    "version_code":  10,
+    "version_name":  "1.7.0",
     "min_supported_version_code":  1,
     "min_supported_version_name":  "1.0.0",
     "min_sdk":  26,
     "target_sdk":  35,
-    "download_url":  "https://cashflow-website-1ur.pages.dev/downloads/CashFlow-v1.6.0.apk",
-    "apk_sha256":  "5e7f816a0fbb1ae305e545680acc0e984c0a8b0c99a9f96fab770c24b7877483",
+    "download_url":  "https://cashflow-website-1ur.pages.dev/downloads/CashFlow-v1.7.0.apk",
+    "apk_sha256":  "50d1502b1b2d759cb35907ccd17a4bb5f0aa9777a8ec893caa0bf39f3c97b5df",
     "signer_cert_sha256":  "2689db5025f902bf7399d5cf0b209dea67470fe581e24c5b6e15e2ac1153b90f",
-    "size_bytes":  4420219,
-    "released_at":  "2026-12-09T01:22:28Z",
+    "size_bytes":  4447983,
+    "released_at":  "2026-12-10T17:50:05Z",
     "mandatory_update":  false,
-    "release_notes_ar":  "خط IBM Plex Sans Arabic البنكي الجديد وإصلاح النصوص المتاكلة في التطبيق بالكامل، إضافة الليمت اليومي والشهري للمحافظ (60 ألف/200 ألف للقائمة و10 آلاف/60 ألف للجديدة)، معاينة أرباح الفترة من الرسائل بدون تسجيل، وحماية الرصيد الافتتاحي وتصحيح حسابات التقارير.",
-    "release_notes_en":  "New IBM Plex Sans Arabic fintech typography with app-wide text clipping fixes, daily and monthly wallet limits (60k/200k established \u0026 10k/60k new wallets), non-destructive SMS profit preview, opening-balance SMS protection, and period report accuracy fixes."
+    "release_notes_ar":  "إضافة نظام تتبع حدود المحافظ الإلكترونية المنفصل (الاستلام والإرسال يومياً وشهرياً) مع تحذيرات 70% و85% و95% و100% وتنبيه حبس الرصيد.",
+    "release_notes_en":  "Added separate daily and monthly incoming/outgoing wallet limit tracking with 70/85/95/100% alerts and trapped-funds warning."
 }
