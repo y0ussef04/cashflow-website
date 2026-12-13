@@ -56,16 +56,16 @@ export function FeaturesSection() {
           </p>
         </div>
 
-        <div className="mt-6 sm:mt-10 grid gap-3 sm:gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-6 sm:mt-10 grid gap-3.5 sm:gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {t.features.items.map((item, idx) => (
             <article
               key={item.id}
-              className={`cf-card cf-transition flex-col p-4 sm:p-5 hover:border-cf-primary/40 ${
+              className={`cf-card cf-card-interactive flex-col p-5 sm:p-6 ${
                 !showAllMobile && idx >= 4 ? "hidden sm:flex" : "flex"
               }`}
             >
               <div className="flex items-center gap-3 sm:justify-between sm:gap-2">
-                <div className="flex h-9 w-9 sm:h-10 sm:w-10 shrink-0 items-center justify-center rounded-xl bg-cf-primary-container">
+                <div className="flex h-10 w-10 sm:h-11 sm:w-11 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-blue-50 to-blue-100/80 border border-blue-200/70 shadow-xs">
                   <FeatureIcon kind={item.icon} />
                 </div>
                 <h3 className="text-[15px] font-bold leading-snug text-cf-on-surface sm:hidden">

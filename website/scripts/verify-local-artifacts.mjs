@@ -78,7 +78,9 @@ test('security header policy includes framing, MIME, CSP and release cache contr
 test('Pages configuration and signed catalog connection policy are exported', () => {
   assert.ok(readFileSync(resolve(web, 'wrangler.jsonc'), 'utf8').includes('pages_build_output_dir'));
   assert.ok(readFileSync(resolve(web, 'out/_headers'), 'utf8').includes("connect-src 'self' https://oxttfkanbcfegyqisogp.supabase.co"));
-  assert.ok(readFileSync(resolve(web, 'out/index.html'), 'utf8').includes('id="plans"'));
+  const indexHtml = readFileSync(resolve(web, 'out/index.html'), 'utf8');
+  assert.ok(!indexHtml.includes('id="plans"'), 'Pricing/plans section must be removed from public homepage');
+  assert.ok(indexHtml.includes('id="google-play"'), 'Google Play Coming Soon section must be present on homepage');
   assert.ok(!readFileSync(resolve(web, 'out/sitemap.xml'), 'utf8').includes('cashflow.example.com'));
 });
 

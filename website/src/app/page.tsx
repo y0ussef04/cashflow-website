@@ -8,7 +8,7 @@ import { DownloadSection } from "@/components/DownloadSection";
 import { FaqSection } from "@/components/FaqSection";
 import { AboutDeveloperSection } from "@/components/AboutDeveloperSection";
 import { FooterSection } from "@/components/FooterSection";
-import { PricingSection } from "@/components/PricingSection";
+import { GooglePlaySection } from "@/components/GooglePlaySection";
 
 export default function HomePage() {
   return (
@@ -19,7 +19,7 @@ export default function HomePage() {
         <FeaturesSection />
         <HowItWorksSection />
         <AppPreviewSection />
-        <PricingSection />
+        <GooglePlaySection />
         <DownloadSection />
         <FaqSection />
         <AboutDeveloperSection />

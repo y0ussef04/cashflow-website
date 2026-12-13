@@ -27,14 +27,14 @@ export function Navbar() {
     { href: anchor("#features"), label: t.nav.features },
     { href: anchor("#how-it-works"), label: t.nav.howItWorks },
     { href: anchor("#preview"), label: t.nav.preview },
-    { href: anchor("#plans"), label: lang === "ar" ? "الباقات" : "Plans" },
+    { href: anchor("#google-play"), label: lang === "ar" ? "قريباً على Play Store" : "Google Play" },
     { href: anchor("#faq"), label: t.nav.faq },
   ];
 
   const handleLinkClick = () => setMobileOpen(false);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-cf-border bg-cf-surface/95 backdrop-blur-sm">
+    <header className="sticky top-0 z-50 border-b border-cf-border/75 bg-white/80 backdrop-blur-xl shadow-xs">
       <a
         href="#main-content"
         className="sr-only focus:not-sr-only focus:absolute focus:start-4 focus:top-3 focus:z-50 focus:rounded-lg focus:bg-cf-primary focus:px-4 focus:py-2 focus:text-xs focus:font-semibold focus:text-white"
@@ -88,7 +88,7 @@ export function Navbar() {
 
           <a
             href={anchor("#download")}
-            className="cf-transition inline-flex min-h-[40px] whitespace-nowrap items-center gap-2 rounded-xl bg-cf-primary px-4 py-2 text-sm font-semibold text-white hover:bg-cf-primary-pressed focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cf-primary"
+            className="cf-btn-primary cf-transition inline-flex min-h-[40px] whitespace-nowrap items-center gap-2 rounded-xl px-4 py-2 text-sm font-semibold text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cf-primary"
           >
             {isApkAvailable ? (
               <Download className="h-4 w-4" aria-hidden="true" />

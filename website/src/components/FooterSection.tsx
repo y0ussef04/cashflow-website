@@ -12,6 +12,7 @@ import {
   Shield,
 } from "lucide-react";
 import { CashFlowLogoMark } from "@/components/BrandLogo";
+import { GooglePlayBadgeIcon } from "@/components/GooglePlaySection";
 import { useLanguage } from "@/components/LanguageProvider";
 import { usePathname } from "next/navigation";
 import { usePublicCatalog } from "@/components/PublicCatalogProvider";
@@ -29,8 +30,8 @@ export function FooterSection() {
     { href: anchor("#features"), label: t.nav.features },
     { href: anchor("#how-it-works"), label: t.nav.howItWorks },
     { href: anchor("#preview"), label: t.nav.preview },
+    { href: anchor("#google-play"), label: lang === "ar" ? "قريباً على Google Play" : "Google Play" },
     { href: anchor("#download"), label: t.nav.downloadCta },
-    { href: anchor("#plans"), label: lang === "ar" ? "الباقات" : "Plans" },
     { href: anchor("#faq"), label: t.nav.faq },
   ];
 
@@ -62,6 +63,18 @@ export function FooterSection() {
               <p className="mt-3 sm:mt-4 max-w-sm text-xs sm:text-sm leading-relaxed text-cf-on-surface-variant">
                 {t.footer.description}
               </p>
+              <a
+                href={anchor("#google-play")}
+                className="cf-transition mt-4 inline-flex items-center gap-2.5 rounded-xl border border-slate-800 bg-slate-950 px-3.5 py-2 text-white hover:bg-slate-900"
+              >
+                <GooglePlayBadgeIcon className="h-5 w-5 shrink-0" />
+                <div className="flex flex-col leading-tight">
+                  <span className="text-[10px] font-semibold text-emerald-300">
+                    {lang === "ar" ? "قريباً على" : "COMING SOON ON"}
+                  </span>
+                  <span className="font-tabular text-xs font-bold text-white">Google Play</span>
+                </div>
+              </a>
             </div>
 
             {/* Navigation Column */}

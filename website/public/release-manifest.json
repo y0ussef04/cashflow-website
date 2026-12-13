@@ -1,18 +1,18 @@
 {
     "status":  "PUBLISHED",
     "application_id":  "com.cashflow.app",
-    "version_code":  11,
-    "version_name":  "1.7.1",
+    "version_code":  13,
+    "version_name":  "1.7.3",
     "min_supported_version_code":  1,
     "min_supported_version_name":  "1.0.0",
     "min_sdk":  26,
     "target_sdk":  35,
-    "download_url":  "https://cashflow-website-1ur.pages.dev/downloads/CashFlow-v1.7.1.apk",
-    "apk_sha256":  "6e2813ef16b961ed8ca93f03ffa76a06b88cdd2e35ed74eda6229404a800d402",
+    "download_url":  "https://cashflow-website-1ur.pages.dev/downloads/CashFlow-v1.7.3.apk",
+    "apk_sha256":  "b5d4f3cdb12ef7b9d1e2b4f58dcdd7b8cb304fd6344b18b312e37744587c778c",
     "signer_cert_sha256":  "2689db5025f902bf7399d5cf0b209dea67470fe581e24c5b6e15e2ac1153b90f",
-    "size_bytes":  4453159,
-    "released_at":  "2026-12-10T21:29:30Z",
+    "size_bytes":  4842734,
+    "released_at":  "2026-12-13T23:22:52Z",
     "mandatory_update":  false,
-    "release_notes_ar":  "إضافة ميزة تسوية وتعديل رصيد المحافظ الإلكترونية مباشرةً للرصيد الفعلي الحالي بدون التأثير على الأرباح أو حدود الاستخدام اليومية والشهرية.",
-    "release_notes_en":  "Added direct wallet balance adjustment to match actual current balance without affecting profits or daily/monthly usage limits."
+    "release_notes_ar":  "تطوير النسخ الاحتياطي السحابي ليحفظ نسخة مستقلة لكل جهاز بكوده مع إمكانية اختيار الجهاز عند الاسترجاع، وإضافة الحساب العكسي الدقيق للعمولة على المبلغ الصافي في السحب الشامل للعمولة.",
+    "release_notes_en":  "Per-device independent cloud backups keyed by device code with device picker on restore, plus exact gross-to-net commission calculation for fee-inclusive withdrawals."
 }
