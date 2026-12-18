@@ -17,16 +17,16 @@
   --cf-logo-fold: #1e3a8a;
   --cf-logo-sky: #0ea5e9;
 
-  /* Neutral Light Surfaces (Soft Neo-Bank Ice-Slate) */
-  --cf-bg: #f0f4fa;
+  /* Neutral Light Surfaces (Clean Luxury Slate) */
+  --cf-bg: #f8fafc;
   --cf-surface: #ffffff;
-  --cf-surface-low: #e8eef7;
-  --cf-surface-container: #e8eef7;
-  --cf-surface-high: #dce5f2;
+  --cf-surface-low: #f1f5f9;
+  --cf-surface-container: #f1f5f9;
+  --cf-surface-high: #e2e8f0;
   --cf-on-surface: #0f172a;
   --cf-on-surface-variant: #475569;
-  --cf-text-muted: #475569;
-  --cf-outline-variant: #cbd5e1;
+  --cf-text-muted: #64748b;
+  --cf-outline-variant: #e2e8f0;
   --cf-separator: #e2e8f0;
 
   /* Semantic Colors */
@@ -103,17 +103,14 @@ html[lang="en"] body {
   font-variant-numeric: tabular-nums;
 }
 
-/* Frosted Neo-Bank glass card matching CashFlow Android Direction A */
+/* Clean Luxury Glass Card */
 .cf-card {
-  background: linear-gradient(180deg, rgba(255, 255, 255, 0.96) 0%, rgba(248, 251, 255, 0.92) 100%);
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
-  border: 1px solid rgba(203, 213, 225, 0.72);
-  border-radius: 20px;
+  background: #ffffff;
+  border: 1px solid rgba(226, 232, 240, 0.9);
+  border-radius: 22px;
   box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.95),
-    0 10px 30px -10px rgba(15, 23, 42, 0.08),
-    0 2px 6px rgba(15, 23, 42, 0.03);
+    0 1px 2px rgba(15, 23, 42, 0.03),
+    0 8px 24px -12px rgba(15, 23, 42, 0.06);
 }
 
 .cf-card-interactive {
@@ -123,12 +120,11 @@ html[lang="en"] body {
 }
 
 .cf-card-interactive:hover {
-  transform: translateY(-3px);
-  border-color: rgba(37, 99, 235, 0.35);
+  transform: translateY(-2px);
+  border-color: rgba(37, 99, 235, 0.3);
   box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 1),
-    0 20px 40px -16px rgba(30, 58, 138, 0.16),
-    0 4px 12px rgba(15, 23, 42, 0.05);
+    0 4px 12px rgba(15, 23, 42, 0.04),
+    0 18px 36px -16px rgba(30, 58, 138, 0.14);
 }
 
 .cf-hero-gradient {
