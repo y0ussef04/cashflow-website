@@ -394,7 +394,7 @@ export const translations: Record<Language, TranslationContent> = {
         {
           question: "هل بيسجّل العمليات تلقائياً؟",
           answer:
-            "نعم، يقدر يقرأ إشعارات أو رسائل المحافظ محلياً على جهازك ويسجّل العمليات الواضحة تلقائياً، مع إمكانية مراجعة أو تعديل أي عملية قبل التقفيل.",
+            "نعم، يقدر يقرأ إشعارات رسائل المحافظ محلياً على جهازك ويسجّل العمليات الواضحة تلقائياً بدون الحاجة لصلاحية قراءة صندوق الـ SMS، مع إمكانية مراجعة أو تعديل أي عملية قبل التقفيل.",
         },
         {
           question: "هل التطبيق شغال بدون إنترنت؟",
@@ -443,8 +443,8 @@ export const translations: Record<Language, TranslationContent> = {
           body: "تُخزَّن جميع السجلات المحاسبية للمكتب (المحافظ الإلكترونية، أرصدة الخزنة، عمليات الإيداع والسحب، العمولات، المصروفات، والتقفيلات اليومية) محلياً داخل قاعدة بيانات SQLite (Room) على هاتفك ولا يتم رفعها إلى خوادم خارجية. النسخ الاحتياطي وتصدير ملفات CSV يتم محلياً بناءً على طلبك.",
         },
         {
-          heading: "2. صلاحيات رسائل SMS والإشعارات (اختيارية)",
-          body: "في حال منحك صلاحية قراءة رسائل SMS أو الإشعارات، يقوم التطبيق بتحليل رسائل شركات المحافظ محلياً على جهازك فقط لإضافتها إلى قائمة المراجعة قبل الترحيل للدفتر. يمكنك استخدام التطبيق يدوياً بالكامل بدون منح هذه الصلاحيات.",
+          heading: "2. صلاحية إشعارات رسائل المحافظ (اختيارية)",
+          body: "لا يطلب التطبيق صلاحيات قراءة أو استقبال رسائل SMS (READ_SMS / RECEIVE_SMS). في حال منحك صلاحية قراءة الإشعارات اختيارياً (أو مشاركة نص الرسالة يدوياً)، يقوم التطبيق بتحليل إشعارات شركات المحافظ محلياً على جهازك فقط لإضافتها إلى قائمة المراجعة قبل الترحيل للدفتر. يمكنك استخدام التطبيق يدوياً بالكامل بدون منح هذه الصلاحية.",
         },
         {
           heading: "3. مزامنة الترخيص والاشتراك",
@@ -756,8 +756,8 @@ export const translations: Record<Language, TranslationContent> = {
           body: "All business accounting records (e-wallets, cashbox balances, Cash In and Cash Out transactions, commissions, operating expenses, and daily closing snapshots) are stored locally in an SQLite (Room) database on your Android device and are not uploaded to external servers. Local backups and CSV exports are generated on-device only when you initiate them.",
         },
         {
-          heading: "2. Optional SMS & Notification Permissions",
-          body: "If you grant SMS or notification access, CashFlow parses Egyptian wallet provider messages locally on your device to populate the SMS review queue. You can skip these permissions and record all transactions manually.",
+          heading: "2. Optional Wallet Notification Access",
+          body: "CashFlow does not request Android READ_SMS or RECEIVE_SMS inbox permissions. If you optionally grant Notification Listener access (or share a message manually), CashFlow parses Egyptian wallet provider alerts locally on your device to populate the review queue. You can skip this permission and record all transactions manually.",
         },
         {
           heading: "3. License & Subscription Sync",

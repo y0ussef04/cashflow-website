@@ -47,8 +47,8 @@ export default function PrivacyPolicyPage() {
             </h2>
             <p>
               {isAr
-                ? "جميع بياناتك المحاسبية — بما في ذلك المحافظ، المعاملات، العمولات، المصروفات، التقارير ورسائل SMS المعالجة — تُخزَّن محلياً على جهازك داخل قاعدة بيانات Room ولا تُرفع تلقائياً إلى خوادم خارجية. أنت تتحكم في النسخ والتقارير التي تختار تصديرها أو مشاركتها."
-                : "All merchant accounting records — including wallets, Cash In / Cash Out operations, commissions, expenses, daily closings, financial reports, parsed SMS transactions, and local backups — are stored strictly locally on your device inside the Room database and are not automatically uploaded to Supabase or any external server. You control any backup or report that you choose to export or share."}
+                ? "جميع بياناتك المحاسبية — بما في ذلك المحافظ، المعاملات، العمولات، المصروفات، التقارير وإشعارات رسائل المحافظ المعالجة — تُخزَّن محلياً على جهازك داخل قاعدة بيانات Room ولا تُرفع تلقائياً إلى خوادم خارجية إلا إذا قمت بتسجيل الدخول وتفعيل النسخ الاحتياطي السحابي الاختياري. أنت تتحكم بالكامل في النسخ والتقارير التي تختار تصديرها أو استعادتها أو حذفها."
+                : "All merchant accounting records — including wallets, Cash In / Cash Out operations, commissions, expenses, daily closings, financial reports, parsed wallet notification entries, and local backups — are stored strictly locally on your device inside the Room database and are not uploaded to external servers unless you sign in and opt into cloud backup. You control any backup or report that you choose to export, restore, or delete."}
             </p>
           </section>
 
@@ -65,12 +65,12 @@ export default function PrivacyPolicyPage() {
 
           <section className="space-y-3 text-sm sm:text-base leading-relaxed text-cf-on-surface-variant">
             <h2 className="text-lg font-bold text-cf-on-surface">
-              {isAr ? "3. معالجة رسائل المحافظ والنسخ الاحتياطي والقفل الحيوي" : "3. SMS Processing, Local Backups & Biometric Lock"}
+              {isAr ? "3. معالجة إشعارات رسائل المحافظ والنسخ الاحتياطي والقفل الحيوي" : "3. Wallet Notification Processing, Backups & Biometric Lock"}
             </h2>
             <p>
               {isAr
-                ? "تتم قراءة إشعارات/رسائل المحافظ الإلكترونية محلياً على الجهاز فقط لإنشاء مسودات مراجعة محاسبية دون أي إرسال خارجي. تُحمى النسخ الاحتياطية عبر نظام ملفات Android، ويتم حماية مفاتيح الترخيص عبر Android Keystore (AES-256-GCM) مع دعم القفل البيومتري المحلي."
-                : "Wallet SMS/notifications are parsed strictly on-device to populate your local review queue without external transmission. Backups remain under your local file control, license state is encrypted via Android Keystore (AES-256-GCM), and app access can be protected with local Biometric Lock."}
+                ? "لا يطلب التطبيق صلاحيات قراءة أو استقبال رسائل SMS (READ_SMS أو RECEIVE_SMS). تتم قراءة إشعارات رسائل المحافظ الإلكترونية (اختيارياً عبر صلاحية قراءة الإشعارات أو المشاركة اليدوية للنص) محلياً على الجهاز فقط لإنشاء مسودات مراجعة محاسبية دون أي إرسال خارجي. تُحمى النسخ الاحتياطية عبر نظام ملفات Android (أو النسخ السحابي الاختياري المرتبط بحسابك)، ويتم حماية مفاتيح الترخيص عبر Android Keystore (AES-256-GCM) مع دعم القفل البيومتري المحلي."
+                : "The app does not request Android SMS inbox permissions (READ_SMS or RECEIVE_SMS). Wallet alert notifications (via optional Android Notification Listener access or manual text sharing) are parsed strictly on-device to populate your local review queue without external transmission. Local backups remain under your file control (with optional per-device cloud backup when signed in), license state is encrypted via Android Keystore (AES-256-GCM), and app access can be protected with local Biometric Lock."}
             </p>
           </section>
 
